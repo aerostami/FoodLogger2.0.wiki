@@ -4,7 +4,7 @@ Welcome to the FoodLogger2.0 wiki!
 
 ## Introduction:
 
-![Food Logger Architecture](https://lh3.googleusercontent.com/drive-viewer/AITFw-wMRw_Gj-WB2EPhHl6_SG5nXXVSexwTcXoamr_-Ce9D9-ilruTk4qklOdBLBuPXQapAB27MCro_8trTVQrlIk2jZO9YMw=s600)
+![Food Logger Architecture](https://lh3.googleusercontent.com/drive-viewer/AITFw-wbaxaCeh7ghm5n_oHkkjnr7HkQGqk4U9MGhkA8lm5d8vzydAZmvCPUV7VYN2bbICZaq9c5QajaFDU5Sng9rmzfHuh7LA=s1200)
 
 The food logging application is designed to help users track and manage their diet effectively. It offers a range of features and utilizes various data sources to enhance the user experience. This chapter provides an overview of the app, its capabilities, and the benefits of using it across multiple platforms.
 
