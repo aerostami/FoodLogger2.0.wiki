@@ -4,9 +4,9 @@ Welcome to the FoodLogger2.0 wiki!
 
 ## Introduction:
 
+![Food Logger Architecture](https://lh3.googleusercontent.com/drive-viewer/AITFw-wMRw_Gj-WB2EPhHl6_SG5nXXVSexwTcXoamr_-Ce9D9-ilruTk4qklOdBLBuPXQapAB27MCro_8trTVQrlIk2jZO9YMw=s600)
 
 The food logging application is designed to help users track and manage their diet effectively. It offers a range of features and utilizes various data sources to enhance the user experience. This chapter provides an overview of the app, its capabilities, and the benefits of using it across multiple platforms.
-![Food Logger Architecture](https://lh3.googleusercontent.com/drive-viewer/AITFw-wMRw_Gj-WB2EPhHl6_SG5nXXVSexwTcXoamr_-Ce9D9-ilruTk4qklOdBLBuPXQapAB27MCro_8trTVQrlIk2jZO9YMw=s400)
 
 ### 1.1 Overview of the Food Logging Application:
 The food logging application is a powerful tool designed to assist users in effectively tracking and managing their dietary intake. With its intuitive interface and comprehensive features, the app empowers individuals to take control of their eating habits and make informed decisions for their health and well-being. By providing a holistic view of the user's diet, the app enables them to monitor their food intake, access detailed nutritional information, and track their progress towards their dietary goals. Whether users aim to lose weight, maintain a balanced diet, or manage specific dietary restrictions, the food logging application offers a versatile solution. With its compatibility across multiple platforms, including Android, iOS, and website versions, users can seamlessly access and utilize the app on their preferred devices, ensuring convenience and flexibility. By leveraging the app's functionalities, users can embark on a journey towards a healthier lifestyle, supported by verified nutritional information and personalized insights.
